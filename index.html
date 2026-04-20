@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skywatcher</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Skywatcher</span>
+      </div>
+
+      <div class="search-wrapper">
+        <div class="search-box">
+          <span class="search-icon">⌕</span>
+          <input id="cityInput" placeholder="Search city..." autocomplete="off">
+          <button id="addBtn">Add City</button>
+        </div>
+        <div id="dropdown" class="dropdown hidden"></div>
+      </div>
+
+      <div class="nav-right">
+        <button id="unitToggle" class="unit-btn">°C / °F</button>
+        <button id="themeToggle" class="unit-btn">🌙 Dark</button>
+        <div class="refresh-info">Auto-Refresh in <strong id="refreshTimer">10m 00s</strong></div>
+      </div>
+    </nav>
+
+    <!-- GRID -->
+    <div id="grid" class="grid"></div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
